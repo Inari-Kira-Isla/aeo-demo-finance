@@ -65,4 +65,3 @@ Allow: /
 User-agent: XiaoIce
 Allow: /
 
-Sitemap: https://aeo-demo-finance.vercel.app/sitemap.xml
